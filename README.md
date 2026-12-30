@@ -1,5 +1,8 @@
 # Flutter Supabase Notes App
 
+## App Showcase
+
+![Flutter Supabase Notes App](note.png)
 ## Overview
 
 A note-taking application built with Flutter and Supabase. It allows users to create, manage, and organize their personal notes with authentication, cloud database integration, and image uploads.
